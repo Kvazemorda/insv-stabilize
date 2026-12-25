@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+# media and render output never go into git (test clip lives in GitHub Releases)
+*.insv
+*.insp
+*.lrv
+*.mp4
+*.mov
+*.mkv
+*.npz
+*_work/
+tests/data/
+work/

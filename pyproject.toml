@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insv-stabilize"
+version = "0.1.0"
+description = "Stitch and stabilize Insta360 X5 360 video (.insv) into a flat video using the camera's own gyro data"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.8"]
+keywords = ["insta360", "x5", "insv", "360", "stabilization", "gyro", "stitching"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+insv-stabilize = "insv_stabilize.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Kvazemorda/insv-stabilize"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["heavy: needs the test clip and runs the engine (minutes of CPU, not for laptops without cooling)"]

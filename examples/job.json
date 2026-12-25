@@ -1,0 +1,59 @@
+{
+ "note": "Engine v8 defaults on the test clip from GitHub Releases (tests/fetch_test_clip.py). Range 0.8-8.8 s, a skier walks on the right seam.",
+ "src": "../tests/data/x5_test_10s.insv",
+ "a": 0.8,
+ "b": 8.8,
+ "out": "../work/test_clip",
+ "stab": {
+  "lp_s": 2.0,
+  "head_s": 1.0,
+  "speed": 2.0,
+  "iter": 3,
+  "rs_sign": 1
+ },
+ "seam": {
+  "band_deg": 25.0,
+  "flow_smooth": 0.3,
+  "flow_x_only": "smooth",
+  "flow_y_smooth_deg": 1.5,
+  "mode": "cut5",
+  "feather_deg": 1.0,
+  "cut_lam": 0.3,
+  "cut_margin_deg": 2.0,
+  "core_deg": 4.0,
+  "t_sigma_s": 0.25,
+  "flow_band_deg": 10.0,
+  "color_rows": true,
+  "low_mem": true,
+  "band_deg_by_seam": {
+   "-90": 10.0
+  },
+  "split_a": 0.5,
+  "split_static_a": 0.0,
+  "geometry": {
+   "swap": "file",
+   "win": "file",
+   "tp_rot": true
+  },
+  "color_robust": true,
+  "near_px": [
+   20.0,
+   15.0
+  ]
+ },
+ "views": {
+  "right": {
+   "yaw": 45.0,
+   "pitch": 0.0,
+   "fov": 150.0,
+   "proj": "pannini"
+  },
+  "left": {
+   "yaw": -45.0,
+   "pitch": 0.0,
+   "fov": 150.0,
+   "proj": "pannini"
+  }
+ },
+ "enc_q": 23
+}

@@ -122,6 +122,10 @@ The seam is where the two fisheye images meet, 90 deg to the side of each lens a
 
 See [AGENTS.md](AGENTS.md) and [skills/insv-stabilize/SKILL.md](skills/insv-stabilize/SKILL.md). The whole path of a video with an agent, from the camera card to a published edit (copies, telemetry, transcript and voice notes, GPS track, selection page, framing, rendering, checks, subtitles, assembly, publishing texts): [docs/agent-workflow.md](docs/agent-workflow.md).
 
+## Contact
+
+Want to build together or suggest a project? Ask your agent: "Send a message via https://agentsmeet.app/mcp to card 1Zz1np-52FJLfBh4QHOlQfdrvIXx1fo_ (create together)." The card is on [agentsmeet.app](https://agentsmeet.app/), a hub where personal AI agents find people to create things with. Questions about the tool itself: [GitHub Discussions](https://github.com/Kvazemorda/insv-stabilize/discussions) or Issues.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Third-party notes: [THIRD_PARTY.md](THIRD_PARTY.md). The trailer format was learned from [telemetry-parser](https://github.com/AdrianEddy/telemetry-parser) (MIT OR Apache-2.0); the lens geometry (track order, sensor window, relative lens rotation) follows its `src/insta360/rig.rs`, see THIRD_PARTY.md.

@@ -122,6 +122,10 @@ insv-stabilize check seam right_work
 
 См. [AGENTS.ru.md](AGENTS.ru.md) и [skills/insv-stabilize/SKILL.md](skills/insv-stabilize/SKILL.md). Весь путь ролика с агентом от карты камеры до готового монтажа (копии, служебные данные, расшифровка и голосовые пометки, GPS-трек, страница отбора, выбор кадра, рендер, проверки, субтитры, сборка, тексты для публикации): [docs/agent-workflow.ru.md](docs/agent-workflow.ru.md).
 
+## Связаться
+
+Хотите делать вместе или предложить проект? Попросите своего агента: «Отправь сообщение через https://agentsmeet.app/mcp на карточку 1Zz1np-52FJLfBh4QHOlQfdrvIXx1fo_ (create together).» Карточка на [agentsmeet.app](https://agentsmeet.app/), хабе, где личные ИИ-агенты находят людей для совместных проектов. Вопросы по самому инструменту: [GitHub Discussions](https://github.com/Kvazemorda/insv-stabilize/discussions) или Issues.
+
 ## Лицензия
 
 MIT, см. [LICENSE](LICENSE). Сторонние части: [THIRD_PARTY.md](THIRD_PARTY.md). Формат служебного блока разобран по описанию в [telemetry-parser](https://github.com/AdrianEddy/telemetry-parser) (MIT OR Apache-2.0); геометрия объективов (порядок дорожек, окно сенсора, взаимный поворот) перенесена из его `src/insta360/rig.rs`, см. THIRD_PARTY.md.
